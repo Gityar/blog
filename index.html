@@ -3,7 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tenaye Newborn | ጤናዬ የጨቅላ ሕፃናት ጤና ትምህርት እና LMS — blog.newborns.et</title>
+  <title>Tenaye Newborn Blog | blog.newborns.et</title>
+  <meta name="description" content="Plain-language and clinical newborn health education, guides, and updates in English and Amharic on blog.newborns.et." />
+  <link rel="canonical" href="https://blog.newborns.et/" />
+
+  <!-- Google Search Console Verification (replace content with your verification token) -->
+  <meta name="google-site-verification" content="YOUR_GOOGLE_SEARCH_CONSOLE_VERIFICATION_CODE" />
+
+  <!-- Google AdSense (existing publisher ID preserved) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8076789449324493" crossorigin="anonymous"></script>
+
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-THG2NNNF"></script>
+  <!-- Google Analytics 4 (replace G-XXXXXXXXXX with your GA4 Measurement ID) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -11,83 +31,72 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <script>
     tailwind.config = {
-      theme: { extend: {
-        fontFamily: { sans:['Plus Jakarta Sans','Inter','Noto Sans Ethiopic','sans-serif'], ethiopic:['Noto Sans Ethiopic','Plus Jakarta Sans','Inter','sans-serif'] },
-        colors: { brand:{50:'#F0FDFA',100:'#CCFBF1',200:'#99F6E4',500:'#14B8A6',600:'#0D9488',700:'#0F766E',800:'#115E59',900:'#134E4A'},
-                  warm:{50:'#FFFBEB',100:'#FEF3C7',500:'#F59E0B',600:'#D97706'} }
-      }}
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'Inter', 'Noto Sans Ethiopic', 'sans-serif'],
+            ethiopic: ['Noto Sans Ethiopic', 'Plus Jakarta Sans', 'Inter', 'sans-serif']
+          },
+          colors: {
+            brand: { 50:'#F0FDFA', 100:'#CCFBF1', 200:'#99F6E4', 500:'#14B8A6', 600:'#0D9488', 700:'#0F766E', 800:'#115E59', 900:'#134E4A' },
+            warm: { 50:'#FFFBEB', 100:'#FEF3C7', 500:'#F59E0B', 600:'#D97706' }
+          }
+        }
+      }
     };
   </script>
   <style>
-    body { font-family:'Plus Jakarta Sans','Inter','Noto Sans Ethiopic',sans-serif; background-color:#F8FAFC; color:#0F172A; }
-    .ethiopic-text { font-family:'Noto Sans Ethiopic','Plus Jakarta Sans','Inter',sans-serif; line-height:1.75; }
-    ::-webkit-scrollbar { width:8px; height:8px; }
-    ::-webkit-scrollbar-track { background:#F1F5F9; }
-    ::-webkit-scrollbar-thumb { background:#CBD5E1; border-radius:9999px; }
-    ::-webkit-scrollbar-thumb:hover { background:#94A3B8; }
-    @keyframes fadeSlide { from{opacity:0;transform:translateY(8px);} to{opacity:1;transform:translateY(0);} }
-    .animate-fade-slide { animation:fadeSlide 0.28s ease-out forwards; }
-    .prose h3 { font-weight:800; font-size:1.05rem; color:#0f172a; margin-top:1rem; }
-    .prose ul { list-style:disc; padding-left:1.25rem; }
-    .prose ol { list-style:decimal; padding-left:1.25rem; }
-    .prose li { margin:0.35rem 0; }
-    .nb-dc-timer-note { font-size: 0.75rem; color: #334155; line-height: 1.5; }
-    .nb-dc-timer-note.is-fast { color: #b91c1c; font-weight: 700; background: #fef2f2; border: 1px solid #fecaca; padding: 0.5rem 0.75rem; border-radius: 0.75rem; }
-    @media print { .no-print{display:none!important;} .print-only{display:block!important;} }
+    body { font-family: 'Plus Jakarta Sans', 'Inter', 'Noto Sans Ethiopic', sans-serif; background-color: #F8FAFC; color: #0F172A; }
+    .ethiopic-text { font-family: 'Noto Sans Ethiopic', 'Plus Jakarta Sans', 'Inter', sans-serif; line-height: 1.75; }
+    @keyframes fadeSlide { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fade-slide { animation: fadeSlide 0.25s ease-out forwards; }
+    .prose h3 { font-weight: 800; font-size: 1.05rem; color: #0f172a; margin-top: 1rem; }
+    .prose ul { list-style: disc; padding-left: 1.25rem; }
+    .prose ol { list-style: decimal; padding-left: 1.25rem; }
+    .prose li { margin: 0.35rem 0; }
+    @media print { .no-print { display: none !important; } }
   </style>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8076789449324493"
-     crossorigin="anonymous"></script>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-THG2NNNF"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-brand-200 selection:text-brand-900">
 
+  <!-- Top Domain Bar -->
   <div class="bg-slate-900 text-slate-200 text-xs py-2 px-4 border-b border-slate-800 no-print">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
-      <div class="flex items-center gap-2 overflow-x-auto">
+      <div class="flex items-center gap-2">
         <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-medium">
           <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> blog.newborns.et
         </span>
         <span id="backend-status-badge" class="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 text-[11px]">
           <i class="fa-solid fa-database text-[10px] text-brand-400"></i><span>Local + Cloud Ready</span>
         </span>
-        <span class="text-slate-400 hidden sm:inline">|</span>
-        <span class="font-mono text-slate-300 truncate" id="current-url-display">https://blog.newborns.et/#/</span>
       </div>
+      <span class="font-mono text-slate-300 truncate" id="current-url-display">https://blog.newborns.et/#/</span>
     </div>
   </div>
 
+  <!-- Header & Navigation -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm no-print">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 md:h-20">
         <a href="#/" onclick="navigateTo('#/'); return false;" class="flex items-center gap-3 group">
-          <div class="w-10 h-10 md:w-11 md:h-11 rounded-2xl bg-gradient-to-br from-brand-600 to-brand-800 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition">
-            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
-              <circle cx="12" cy="9" r="2.2" fill="currentColor" stroke="none" />
-            </svg>
+          <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-brand-600 to-brand-800 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition">
+            <i class="fa-solid fa-heart-pulse text-lg"></i>
           </div>
           <div>
             <div class="flex items-center gap-2">
               <span class="font-extrabold text-lg md:text-xl tracking-tight text-slate-900">Tenaye<span class="text-brand-700">Newborn</span></span>
-              <span class="hidden sm:inline-block text-xs font-semibold px-2 py-0.5 rounded-md bg-brand-50 text-brand-700 border border-brand-200">ጤናዬ</span>
+              <span class="hidden sm:inline-block text-xs font-semibold px-2 py-0.5 rounded-md bg-brand-50 text-brand-700 border border-brand-200">Blog</span>
             </div>
-            <p class="text-[11px] text-slate-500 hidden sm:block" data-i18n="brandTagline">Plain-Language & Clinical Newborn Care</p>
+            <p class="text-[11px] text-slate-500 hidden sm:block" data-i18n="brandTagline">Evidence-Based Newborn Care Blog</p>
           </div>
         </a>
 
-        <nav class="hidden lg:flex items-center gap-1 flex-wrap" id="desktop-nav">
+        <nav class="hidden lg:flex items-center gap-1" id="desktop-nav">
           <a href="#/" onclick="navigateTo('#/'); return false;" data-route="#/" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brand-700 hover:bg-brand-50 transition" data-i18n="navHome">Home</a>
-          <a href="#/parents" onclick="navigateTo('#/parents'); return false;" data-route="#/parents" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brand-700 hover:bg-brand-50 transition" data-i18n="navParents">For Parents</a>
-          <a href="#/nurses" onclick="navigateTo('#/nurses'); return false;" data-route="#/nurses" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brand-700 hover:bg-brand-50 transition" data-i18n="navNurses">Nurses & Students</a>
-          <a href="#/lms" onclick="navigateTo('#/lms'); return false;" data-route="#/lms" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brand-700 hover:bg-brand-50 transition flex items-center gap-1.5">
-            <i class="fa-solid fa-graduation-cap text-brand-600"></i><span data-i18n="navLms">LMS Courses</span>
-          </a>
-          <span id="desktop-custom-nav-items" class="contents"></span>
+          <a href="#/about" onclick="navigateTo('#/about'); return false;" data-route="#/about" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brand-700 hover:bg-brand-50 transition" data-i18n="navAbout">About</a>
+          <a href="#/contact" onclick="navigateTo('#/contact'); return false;" data-route="#/contact" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brand-700 hover:bg-brand-50 transition" data-i18n="navContact">Contact</a>
+          <a href="#/privacy" onclick="navigateTo('#/privacy'); return false;" data-route="#/privacy" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brand-700 hover:bg-brand-50 transition" data-i18n="navPrivacy">Privacy Policy</a>
+          <a href="#/links" onclick="navigateTo('#/links'); return false;" data-route="#/links" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brand-700 hover:bg-brand-50 transition" data-i18n="navLinks">Links</a>
         </nav>
 
         <div class="flex items-center gap-2 sm:gap-3">
@@ -95,91 +104,82 @@
             <button onclick="setLanguage('en')" id="btn-lang-en" class="px-2.5 py-1.5 rounded-lg text-xs font-bold transition bg-white text-brand-700 shadow-sm">EN</button>
             <button onclick="setLanguage('am')" id="btn-lang-am" class="px-2.5 py-1.5 rounded-lg text-xs font-bold transition text-slate-600 hover:text-slate-900 ethiopic-text">አማርኛ</button>
           </div>
-          <button onclick="pullFromBackendApi()" title="Refresh from cloud" class="p-2 rounded-xl text-slate-500 hover:text-brand-700 hover:bg-brand-50 transition">
-            <i class="fa-solid fa-rotate"></i>
+          <button onclick="navigateTo('#/admin')" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition flex items-center gap-1.5">
+            <i class="fa-solid fa-pen-to-square"></i><span data-i18n="navAdmin">Admin</span>
           </button>
-          <div id="header-auth-area"></div>
-          <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-slate-600 hover:bg-slate-100 focus:outline-none" aria-label="Open menu">
-            <i class="fa-solid fa-bars text-lg" id="mobile-menu-icon"></i>
+          <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-slate-600 hover:bg-slate-100" aria-label="Open menu">
+            <i class="fa-solid fa-bars text-lg"></i>
           </button>
         </div>
       </div>
     </div>
 
-    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
-      <a href="#/" onclick="navigateTo('#/'); toggleMobileMenu(); return false;" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700" data-i18n="navHome">Home</a>
-      <a href="#/parents" onclick="navigateTo('#/parents'); toggleMobileMenu(); return false;" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700" data-i18n="navParents">For Parents</a>
-      <a href="#/nurses" onclick="navigateTo('#/nurses'); toggleMobileMenu(); return false;" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700" data-i18n="navNurses">Nurses & Students</a>
-      <a href="#/lms" onclick="navigateTo('#/lms'); toggleMobileMenu(); return false;" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700" data-i18n="navLms">LMS Courses</a>
-      <div id="mobile-custom-nav-items" class="space-y-1"></div>
-      <div class="pt-2 border-t border-slate-100 flex gap-2">
-        <button onclick="navigateTo('#/login'); toggleMobileMenu();" class="flex-1 py-2.5 rounded-xl bg-brand-700 text-white font-semibold text-sm" data-i18n="navLogin">LMS Login / Register</button>
-        <button onclick="navigateTo('#/admin'); toggleMobileMenu();" id="mobile-admin-btn" class="hidden px-4 py-2.5 rounded-xl bg-slate-800 text-amber-300 font-semibold text-sm">Admin</button>
-      </div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-1.5 shadow-lg">
+      <a href="#/" onclick="navigateTo('#/'); toggleMobileMenu(); return false;" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700" data-i18n="navHome">Home</a>
+      <a href="#/about" onclick="navigateTo('#/about'); toggleMobileMenu(); return false;" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700" data-i18n="navAbout">About</a>
+      <a href="#/contact" onclick="navigateTo('#/contact'); toggleMobileMenu(); return false;" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700" data-i18n="navContact">Contact</a>
+      <a href="#/privacy" onclick="navigateTo('#/privacy'); toggleMobileMenu(); return false;" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700" data-i18n="navPrivacy">Privacy Policy</a>
+      <a href="#/links" onclick="navigateTo('#/links'); toggleMobileMenu(); return false;" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700" data-i18n="navLinks">Links</a>
+      <a href="#/admin" onclick="navigateTo('#/admin'); toggleMobileMenu(); return false;" class="block px-4 py-2.5 rounded-xl text-sm font-bold bg-slate-900 text-amber-300 mt-2">Admin Studio</a>
     </div>
   </header>
 
   <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
   <main id="app-viewport" class="flex-1"></main>
 
+  <!-- Post Reader Modal -->
   <div id="content-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/70 backdrop-blur-sm p-4 overflow-y-auto">
     <div class="bg-white rounded-3xl max-w-3xl w-full shadow-2xl border border-slate-200 overflow-hidden my-8 animate-fade-slide">
       <div class="flex items-center justify-between px-6 py-4 bg-slate-50 border-b border-slate-200">
         <div class="flex items-center gap-2">
-          <span id="modal-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-brand-100 text-brand-800">Guide</span>
+          <span id="modal-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-brand-100 text-brand-800">Post</span>
           <span id="modal-date" class="text-xs text-slate-500"></span>
         </div>
-        <div class="flex items-center gap-2">
-          <button onclick="toggleSpeechReadAloud()" class="px-3 py-1.5 rounded-xl bg-brand-50 hover:bg-brand-100 text-brand-700 text-xs font-semibold flex items-center gap-1.5 transition">
-            <i class="fa-solid fa-volume-high"></i><span data-i18n="listenAudio">Listen</span>
-          </button>
-          <button onclick="closeContentModal()" class="w-9 h-9 rounded-xl bg-slate-200/70 hover:bg-slate-300 text-slate-700 flex items-center justify-center transition">
-            <i class="fa-solid fa-xmark"></i>
-          </button>
-        </div>
+        <button onclick="closeContentModal()" class="w-9 h-9 rounded-xl bg-slate-200/70 hover:bg-slate-300 text-slate-700 flex items-center justify-center transition">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
       </div>
       <div id="modal-body" class="p-6 sm:p-8 max-h-[78vh] overflow-y-auto space-y-5"></div>
     </div>
   </div>
 
+  <!-- Footer -->
   <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-16 no-print">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-        <div class="md:col-span-2 space-y-3">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="space-y-3">
           <div class="flex items-center gap-2.5 text-white font-extrabold text-xl">
             <span class="w-8 h-8 rounded-xl bg-brand-600 flex items-center justify-center text-sm"><i class="fa-solid fa-heart-pulse"></i></span>
-            <span>TenayeNewborn <span class="text-brand-400 font-normal">| ጤናዬ</span></span>
+            <span>TenayeNewborn <span class="text-brand-400 font-normal">Blog</span></span>
           </div>
-          <p class="text-sm text-slate-400 max-w-md leading-relaxed" data-i18n="footerDesc">Accessible, evidence-based newborn health education in Plain English and Amharic for parents, midwives, nurses, and healthcare students.</p>
+          <p class="text-sm text-slate-400 leading-relaxed">Accessible, evidence-based newborn health education in Plain English and Amharic.</p>
+          <p class="text-xs text-slate-500 font-mono">https://blog.newborns.et</p>
         </div>
         <div>
-          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3" data-i18n="footerLinks">Platform Routes</h4>
-          <ul class="space-y-2 text-sm" id="footer-routes-list">
-            <li><a href="#/" onclick="navigateTo('#/'); return false;" class="hover:text-brand-400 transition" data-i18n="navHome">Home</a></li>
-            <li><a href="#/parents" onclick="navigateTo('#/parents'); return false;" class="hover:text-brand-400 transition" data-i18n="navParents">For Parents & Families</a></li>
-            <li><a href="#/nurses" onclick="navigateTo('#/nurses'); return false;" class="hover:text-brand-400 transition" data-i18n="navNurses">Nurses & Students</a></li>
-            <li><a href="#/lms" onclick="navigateTo('#/lms'); return false;" class="hover:text-brand-400 transition" data-i18n="navLms">LMS Portal</a></li>
-            <li><a href="#/privacy" onclick="navigateTo('#/privacy'); return false;" class="hover:text-brand-400 transition" data-i18n="navPrivacy">Privacy Policy</a></li>
-          </ul>
-          <div id="footer-custom-links-area" class="mt-3 pt-3 border-t border-slate-800 space-y-2 text-sm"></div>
-        </div>
-        <div>
-          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3" data-i18n="footerAdminTitle">Administration & Hosting</h4>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Navigation</h4>
           <ul class="space-y-2 text-sm">
-            <li id="footer-admin-link" class="hidden">
-              <a href="#/admin" onclick="navigateTo('#/admin'); return false;" class="text-amber-400 hover:text-amber-300 font-semibold flex items-center gap-1.5">
-                <i class="fa-solid fa-lock"></i><span data-i18n="adminUrlLabel">Admin Portal (#/admin)</span>
-              </a>
-            </li>
-            <li class="text-xs text-slate-500 pt-1 font-mono">Domain: https://blog.newborns.et</li>
+            <li><a href="#/" onclick="navigateTo('#/'); return false;" class="hover:text-brand-400 transition">Home</a></li>
+            <li><a href="#/about" onclick="navigateTo('#/about'); return false;" class="hover:text-brand-400 transition">About</a></li>
+            <li><a href="#/contact" onclick="navigateTo('#/contact'); return false;" class="hover:text-brand-400 transition">Contact</a></li>
+            <li><a href="#/privacy" onclick="navigateTo('#/privacy'); return false;" class="hover:text-brand-400 transition">Privacy Policy</a></li>
+            <li><a href="#/links" onclick="navigateTo('#/links'); return false;" class="hover:text-brand-400 transition">Links</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Administration</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#/admin" onclick="navigateTo('#/admin'); return false;" class="text-amber-400 hover:text-amber-300 font-semibold"><i class="fa-solid fa-lock mr-1.5"></i>Admin Portal (#/admin)</a></li>
+            <li class="text-xs text-slate-400 pt-2">Contact: yaregalsemanew@gmail.com</li>
           </ul>
         </div>
       </div>
       <div class="border-t border-slate-800 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-        <p>© 2027 TenayeNewborn (blog.newborns.et). By Yaregal Semanew. For Educational use — always consult a licensed clinician for emergencies.</p>
+        <p>© 2027 TenayeNewborn (blog.newborns.et). By Yaregal Semanew. Educational use only.</p>
         <div class="flex items-center gap-4">
-          <a href="#/privacy" onclick="navigateTo('#/privacy'); return false;" class="hover:text-white transition" data-i18n="navPrivacy">Privacy Policy</a><span>•</span>
-          <button onclick="setLanguage('en')" class="hover:text-white">English</button><span>•</span>
+          <a href="#/privacy" onclick="navigateTo('#/privacy'); return false;" class="hover:text-white transition">Privacy Policy</a>
+          <span>•</span>
+          <button onclick="setLanguage('en')" class="hover:text-white">English</button>
+          <span>•</span>
           <button onclick="setLanguage('am')" class="hover:text-white ethiopic-text">አማርኛ</button>
         </div>
       </div>
@@ -187,16 +187,550 @@
   </footer>
 
   <script>
+    /* ============================================================
+     * CONFIG
+     * ============================================================ */
+    const CANONICAL_ORIGIN = "https://blog.newborns.et";
     const BACKEND_URL_DEFAULT =
       "https://script.google.com/macros/s/AKfycbyh60M0zCUziDp2nrey9FeDg27iNvF_NpQ6UUmPo2vsdRRCB63unkgnerk9qKUOO8Df/exec";
-    const CANONICAL_ORIGIN = "https://blog.newborns.et";
 
-    function isExternalCustomLink(url) {
-      return /^https?:\/\//i.test(url)
-        && !url.startsWith(CANONICAL_ORIGIN + "/#")
-        && !url.startsWith(window.location.origin + "/#");
+    const ADSENSE_CONFIG = {
+      client: "ca-pub-8076789449324493",
+      slots: {
+        homeBanner: "1111111111",
+        sidebar: "2222222222"
+      }
+    };
+
+    const ADMIN_AUTH = {
+      email: "yaregalsemanew@gmail.com",
+      password: "AdminYar1@?"
+    };
+
+    const STORAGE_KEYS = {
+      LANG: "tenaye_blog_lang",
+      POSTS: "tenaye_blog_posts",
+      LINKS: "tenaye_blog_links",
+      ADMIN: "tenaye_blog_admin_auth"
+    };
+
+    const I18N = {
+      en: {
+        brandTagline: "Evidence-Based Newborn Care Blog",
+        navHome: "Home", navAbout: "About", navContact: "Contact",
+        navPrivacy: "Privacy Policy", navLinks: "Links", navAdmin: "Admin",
+        readMore: "Read Full Post"
+      },
+      am: {
+        brandTagline: "በማስረጃ የተደገፈ የጨቅላ ሕፃናት ጤና ብሎግ",
+        navHome: "መነሻ", navAbout: "ስለ እኛ", navContact: "አግኙን",
+        navPrivacy: "የግላዊነት ፖሊሲ", navLinks: "ጠቃሚ ሊንኮች", navAdmin: "አስተዳዳሪ",
+        readMore: "ሙሉውን ያንብቡ"
+      }
+    };
+
+    const DEFAULT_POSTS = [
+      {
+        id: "post-1",
+        category: "Thermal Care",
+        date: "2027-01-01",
+        author: "Yaregal Semanew",
+        titleEn: "Kangaroo Mother Care (Skin-to-Skin): Keeping Your Newborn Warm",
+        titleAm: "የካንጋሮ እናት እንክብካቤ (ቆዳ ለቆዳ)፡ የልጅዎን ሙቀት መጠበቅ",
+        summaryEn: "Newborns lose heat rapidly after birth. Learn how immediate skin-to-skin contact protects breathing, temperature, and bonding.",
+        summaryAm: "ጨቅላ ሕፃናት ከተወለዱ በኋላ የሰውነት ሙቀታቸውን በፍጥነት ያጣሉ።",
+        bodyEn: "<h3>Why Warmth Saves Lives</h3><p>Immediately after birth, place the naked baby upright between the mother's bare breasts and cover both with a warm blanket. Delay the first bath for at least 24 hours.</p>",
+        bodyAm: "<h3>ሙቀት ለምን ሕይወት ያድናል?</h3><p>ልጅ እንደተወለደ በእናቱ ባዶ ደረት መካከል አስተኝተው ሁለቱንም በሞቀ ብርድ ልብስ ይሸፍኑ። የመጀመሪያውን ገላ መታጠብ ቢያንስ ለ24 ሰዓት ያዘግዩ።</p>"
+      },
+      {
+        id: "post-2",
+        category: "Nutrition",
+        date: "2026-12-28",
+        author: "Yaregal Semanew",
+        titleEn: "Exclusive Breastfeeding & First Golden Milk (Colostrum)",
+        titleAm: "ብቸኛ የእናት ጡት ወተት እና የመጀመሪያው ቢጫ ወተት (እንገር)",
+        summaryEn: "Why the thick yellowish first milk is your newborn's first natural vaccine and how to achieve a good latch.",
+        summaryAm: "ወፍራሙ እና ቢጫው የመጀመሪያ ወተት (እንገር) ለልጅዎ የመጀመሪያው ተፈጥሯዊ ክትባት ነው።",
+        bodyEn: "<h3>Colostrum is Liquid Gold</h3><ul><li>Start breastfeeding within the first hour of life.</li><li>Give only breast milk for the first 6 months.</li><li>Ensure the baby's mouth is wide open with chin touching the breast.</li></ul>",
+        bodyAm: "<h3>እንገር ወርቃማ ነው</h3><ul><li>በመጀመሪያው 1 ሰዓት ውስጥ ጡት ማጥባት ይጀምሩ።</li><li>ለመጀመሪያዎቹ 6 ወራት የእናት ጡት ወተት ብቻ ይስጡ።</li></ul>"
+      }
+    ];
+
+    const DEFAULT_LINKS = [
+      { id: "lnk-1", labelEn: "TenayeNewborn Main Portal (newborns.et)", labelAm: "ዋናው የጤናዬ ፖርታል (newborns.et)", url: "https://newborns.et", desc: "Bilingual guides, danger-sign checker, and LMS courses." },
+      { id: "lnk-2", labelEn: "World Health Organization — Newborn Health", labelAm: "የዓለም ጤና ድርጅት — የጨቅላ ሕፃናት ጤና", url: "https://www.who.int/health-topics/newborn-health", desc: "Global evidence-based newborn care guidelines." },
+      { id: "lnk-3", labelEn: "UNICEF — Maternal & Newborn Care", labelAm: "ዩኒሴፍ — የእናቶችና ሕፃናት እንክብካቤ", url: "https://www.unicef.org/health/maternal-and-newborn-health", desc: "Resources for families and frontline health workers." }
+    ];
+
+    function loadJson(key, fallback) {
+      try { const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; }
+      catch { return fallback; }
     }
+
+    const state = {
+      lang: localStorage.getItem(STORAGE_KEYS.LANG) || "en",
+      route: window.location.hash || "#/",
+      posts: loadJson(STORAGE_KEYS.POSTS, DEFAULT_POSTS),
+      links: loadJson(STORAGE_KEYS.LINKS, DEFAULT_LINKS),
+      isAdmin: localStorage.getItem(STORAGE_KEYS.ADMIN) === "true",
+      editingPostId: null,
+      editingLinkId: null,
+      backendUrl: BACKEND_URL_DEFAULT
+    };
+
+    const t = k => (I18N[state.lang] && I18N[state.lang][k]) || I18N.en[k] || k;
+    const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+
+    function savePosts() {
+      localStorage.setItem(STORAGE_KEYS.POSTS, JSON.stringify(state.posts));
+    }
+    function saveLinks() {
+      localStorage.setItem(STORAGE_KEYS.LINKS, JSON.stringify(state.links));
+    }
+
+    function showToast(msg, type = "info") {
+      const box = document.getElementById("toast-container");
+      const el = document.createElement("div");
+      const cls = type === "success" ? "bg-emerald-800 border-emerald-600" : type === "error" ? "bg-rose-800 border-rose-600" : "bg-slate-900 border-slate-700";
+      el.className = `pointer-events-auto text-white border shadow-xl rounded-2xl px-4 py-3 text-sm font-medium animate-fade-slide ${cls}`;
+      el.textContent = msg;
+      box.appendChild(el);
+      setTimeout(() => el.remove(), 3200);
+    }
+
+    function renderAdUnit(slotKey, wrap = "") {
+      const slotId = ADSENSE_CONFIG.slots[slotKey];
+      if (!slotId) return "";
+      const label = state.lang === "am" ? "ማስታወቂያ" : "Advertisement";
+      return `
+        <div class="no-print ${wrap}" aria-label="Advertisement">
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-3 text-center overflow-hidden">
+            <span class="block text-[10px] uppercase tracking-widest text-slate-400 mb-1.5">${label}</span>
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="${ADSENSE_CONFIG.client}"
+                 data-ad-slot="${slotId}"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+          </div>
+        </div>`;
+    }
+
+    function initVisibleAds() {
+      requestAnimationFrame(() => {
+        document.querySelectorAll("#app-viewport ins.adsbygoogle").forEach(ins => {
+          if (!ins.getAttribute("data-adsbygoogle-status")) {
+            try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch {}
+          }
+        });
+      });
+    }
+
+    function navigateTo(hash) {
+      if (!hash.startsWith("#")) hash = "#" + hash;
+      window.location.hash = hash;
+      state.route = hash;
+      renderApp();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    window.addEventListener("hashchange", () => { state.route = window.location.hash || "#/"; renderApp(); });
+
+    function setLanguage(lang) {
+      state.lang = lang;
+      localStorage.setItem(STORAGE_KEYS.LANG, lang);
+      document.documentElement.lang = lang;
+      updateLangButtons();
+      renderApp();
+    }
+
+    function updateLangButtons() {
+      const en = document.getElementById("btn-lang-en");
+      const am = document.getElementById("btn-lang-am");
+      if (state.lang === "en") {
+        en.className = "px-2.5 py-1.5 rounded-lg text-xs font-bold transition bg-white text-brand-700 shadow-sm";
+        am.className = "px-2.5 py-1.5 rounded-lg text-xs font-bold transition text-slate-600 ethiopic-text";
+      } else {
+        am.className = "px-2.5 py-1.5 rounded-lg text-xs font-bold transition bg-white text-brand-700 shadow-sm ethiopic-text";
+        en.className = "px-2.5 py-1.5 rounded-lg text-xs font-bold transition text-slate-600";
+      }
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        el.textContent = t(el.getAttribute("data-i18n"));
+        el.classList.toggle("ethiopic-text", state.lang === "am");
+      });
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById("mobile-menu").classList.toggle("hidden");
+    }
+
+    function openPostModal(id) {
+      const p = state.posts.find(x => x.id === id);
+      if (!p) return;
+      const isAm = state.lang === "am";
+      document.getElementById("modal-badge").textContent = p.category || "Article";
+      document.getElementById("modal-date").textContent = `${p.date || ""} • ${p.author || "Admin"}`;
+      document.getElementById("modal-body").innerHTML = `
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 ${isAm ? "ethiopic-text" : ""}">${esc(isAm ? (p.titleAm || p.titleEn) : p.titleEn)}</h2>
+        <div class="prose prose-slate max-w-none text-slate-700 leading-relaxed ${isAm ? "ethiopic-text" : ""}">${isAm ? (p.bodyAm || p.bodyEn) : p.bodyEn}</div>
+      `;
+      const m = document.getElementById("content-modal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
+
+    function closeContentModal() {
+      const m = document.getElementById("content-modal");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    }
+
+    function renderHomePage() {
+      const isAm = state.lang === "am";
+      const sorted = [...state.posts].sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+      return `
+        <section class="bg-gradient-to-br from-brand-50 via-white to-warm-50 border-b border-slate-200">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-brand-200 text-brand-800 text-xs font-bold shadow-sm">
+              <i class="fa-solid fa-globe text-brand-600"></i> blog.newborns.et
+            </span>
+            <h1 class="mt-4 text-3xl sm:text-5xl font-extrabold text-slate-900 max-w-3xl leading-tight ${isAm ? "ethiopic-text" : ""}">
+              ${isAm ? "የጨቅላ ሕፃናት ጤና ትምህርት እና ጠቃሚ መረጃዎች" : "Trusted Newborn Health Articles & Guides"}
+            </h1>
+            <p class="mt-3 text-slate-600 text-base sm:text-lg max-w-2xl ${isAm ? "ethiopic-text" : ""}">
+              ${isAm ? "ለወላጆች፣ ለነርሶች እና ለቤተሰቦች በቀላል እንግሊዝኛ እና በአማርኛ የተዘጋጁ ጽሑፎች።" : "Practical, evidence-based newborn care posts written in Plain English and Amharic."}
+            </p>
+          </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          ${renderAdUnit("homeBanner", "mb-10")}
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            ${sorted.map(p => `
+              <article class="bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-md transition p-6 flex flex-col">
+                <div class="flex items-center justify-between text-xs mb-3">
+                  <span class="px-2.5 py-0.5 rounded-full bg-brand-50 text-brand-700 font-bold">${esc(p.category || "Blog")}</span>
+                  <span class="text-slate-400">${esc(p.date || "")}</span>
+                </div>
+                <h2 class="text-lg font-extrabold text-slate-900 leading-snug ${isAm ? "ethiopic-text" : ""}">${esc(isAm ? (p.titleAm || p.titleEn) : p.titleEn)}</h2>
+                <p class="text-sm text-slate-600 mt-2 flex-1 leading-relaxed ${isAm ? "ethiopic-text" : ""}">${esc(isAm ? (p.summaryAm || p.summaryEn) : p.summaryEn)}</p>
+                <button onclick="openPostModal('${esc(p.id)}')" class="mt-4 px-4 py-2.5 rounded-xl bg-brand-700 hover:bg-brand-800 text-white text-xs font-bold transition">${t("readMore")}</button>
+              </article>`).join("")}
+          </div>
+        </section>`;
+    }
+
+    function renderAboutPage() {
+      const isAm = state.lang === "am";
+      return `
+        <section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-6">
+          <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 ${isAm ? "ethiopic-text" : ""}">${isAm ? "ስለ እኛ" : "About Tenaye Newborn Blog"}</h1>
+          <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-7 space-y-4 text-slate-700 leading-relaxed ${isAm ? "ethiopic-text" : ""}">
+            <p>${isAm
+              ? "Tenaye Newborn Blog (blog.newborns.et) ለወላጆች፣ ለነርሶች፣ ለአዋላጆች እና ለጤና ተማሪዎች በማስረጃ የተደገፉ የጨቅላ ሕፃናት ጤና ጽሑፎችን የሚያቀርብ መድረክ ነው።"
+              : "Tenaye Newborn Blog (blog.newborns.et) provides accessible, evidence-based newborn health articles for parents, families, nurses, midwives, and healthcare students in both Plain English and Amharic."}</p>
+            <p>${isAm
+              ? "ዓላማችን ሕይወት አድን የሆኑ የሕፃናት እንክብካቤ መረጃዎችን ለሁሉም በቀላሉ ተደራሽ ማድረግ ነው።"
+              : "Our mission is to make life-saving newborn care knowledge easy to understand, practical, and freely available."}</p>
+          </div>
+        </section>`;
+    }
+
+    function renderContactPage() {
+      const isAm = state.lang === "am";
+      return `
+        <section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-6">
+          <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 ${isAm ? "ethiopic-text" : ""}">${isAm ? "አግኙን" : "Contact Us"}</h1>
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 space-y-3 text-sm text-slate-700">
+              <p class="font-bold text-slate-900 text-base">${isAm ? "ቀጥታ አድራሻ" : "Direct Contact"}</p>
+              <p><i class="fa-solid fa-envelope text-brand-700 mr-2"></i>yaregalsemanew@gmail.com</p>
+              <p><i class="fa-solid fa-globe text-brand-700 mr-2"></i>https://blog.newborns.et</p>
+              <p class="text-xs text-slate-500 pt-2">For medical emergencies, always visit the nearest clinic or hospital immediately.</p>
+            </div>
+            <form onsubmit="handleContactSubmit(event)" class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 space-y-3">
+              <input id="c-name" required placeholder="${isAm ? "ስም" : "Your Name"}" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+              <input id="c-email" type="email" required placeholder="Email" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+              <textarea id="c-msg" required rows="4" placeholder="${isAm ? "መልእክትዎ" : "Your Message"}" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm"></textarea>
+              <button type="submit" class="w-full py-2.5 rounded-xl bg-brand-700 hover:bg-brand-800 text-white text-sm font-bold">${isAm ? "መልእክት ላክ" : "Send Message"}</button>
+            </form>
+          </div>
+        </section>`;
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById("c-name").value.trim();
+      const email = document.getElementById("c-email").value.trim();
+      const msg = document.getElementById("c-msg").value.trim();
+      const mailto = `mailto:yaregalsemanew@gmail.com?subject=${encodeURIComponent("Blog Contact from " + name)}&body=${encodeURIComponent(msg + "\n\nFrom: " + name + " <" + email + ">")}`;
+      window.location.href = mailto;
+      showToast("Opening your email client...", "success");
+    }
+
+    function renderPrivacyPage() {
+      const isAm = state.lang === "am";
+      return `
+        <section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-6">
+          <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 ${isAm ? "ethiopic-text" : ""}">${isAm ? "የግላዊነት ፖሊሲ" : "Privacy Policy"}</h1>
+          <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-7 prose prose-slate max-w-none text-sm leading-relaxed ${isAm ? "ethiopic-text" : ""}">
+            <p><strong>Last updated:</strong> January 1, 2027</p>
+            <h3>1. Information We Collect</h3>
+            <p>You can browse <strong>blog.newborns.et</strong> without creating an account. Browser <code>localStorage</code> is used to remember your language preference and admin-created posts stored locally.</p>
+            <h3>2. Google AdSense &amp; Cookies</h3>
+            <p>We use <strong>Google AdSense</strong> to serve advertisements. Third-party vendors, including Google, use cookies to serve ads based on prior visits to this or other websites. You may opt out of personalized advertising by visiting Google Ads Settings.</p>
+            <h3>3. Google Analytics &amp; Search Console</h3>
+            <p>We use Google Analytics and Google Search Console to understand traffic patterns and improve site searchability and content quality.</p>
+            <h3>4. Medical Disclaimer</h3>
+            <p>All content on blog.newborns.et is strictly for educational purposes and does not replace professional medical advice, diagnosis, or emergency care.</p>
+            <h3>5. Contact</h3>
+            <p>Questions about this policy can be sent to <strong>yaregalsemanew@gmail.com</strong>.</p>
+          </div>
+        </section>`;
+    }
+
+    function renderLinksPage() {
+      const isAm = state.lang === "am";
+      return `
+        <section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-6">
+          <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 ${isAm ? "ethiopic-text" : ""}">${isAm ? "ጠቃሚ ሊንኮች" : "Useful Links"}</h1>
+          <div class="space-y-3">
+            ${state.links.map(l => `
+              <a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer"
+                 class="block bg-white rounded-2xl border border-slate-200 hover:border-brand-400 shadow-sm p-5 transition">
+                <div class="flex items-center justify-between gap-2">
+                  <h2 class="font-extrabold text-slate-900 ${isAm ? "ethiopic-text" : ""}">${esc(isAm ? (l.labelAm || l.labelEn) : l.labelEn)}</h2>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-brand-700 text-xs"></i>
+                </div>
+                <p class="text-xs text-slate-500 mt-1">${esc(l.desc || l.url)}</p>
+              </a>`).join("")}
+          </div>
+          ${renderAdUnit("sidebar", "mt-8")}
+        </section>`;
+    }
+
+    function renderAdminPage() {
+      if (!state.isAdmin) {
+        return `
+          <section class="max-w-md mx-auto px-4 py-16">
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-md p-7 space-y-4">
+              <h1 class="text-2xl font-extrabold text-slate-900">Admin Sign In</h1>
+              <input id="adm-email" type="email" placeholder="Admin email" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+              <input id="adm-pass" type="password" placeholder="Password" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+              <button onclick="adminLogin()" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-bold">Sign In</button>
+            </div>
+          </section>`;
+      }
+
+      const editingPost = state.editingPostId === "new"
+        ? { id:"", category:"", date: new Date().toISOString().slice(0,10), author:"Yaregal Semanew", titleEn:"", titleAm:"", summaryEn:"", summaryAm:"", bodyEn:"", bodyAm:"" }
+        : state.posts.find(p => p.id === state.editingPostId);
+
+      const editingLink = state.editingLinkId === "new"
+        ? { id:"", labelEn:"", labelAm:"", url:"", desc:"" }
+        : state.links.find(l => l.id === state.editingLinkId);
+
+      return `
+        <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
+          <div class="flex items-center justify-between flex-wrap gap-3">
+            <div>
+              <h1 class="text-2xl font-extrabold text-slate-900">Admin Content Studio</h1>
+              <p class="text-xs text-slate-500">Create, edit, or delete blog posts and useful links for blog.newborns.et.</p>
+            </div>
+            <div class="flex gap-2">
+              <button onclick="exportPostsJson()" class="px-3 py-2 rounded-xl bg-brand-700 text-white text-xs font-bold">Export JSON</button>
+              <button onclick="adminLogout()" class="px-3 py-2 rounded-xl bg-rose-600 text-white text-xs font-bold">Sign Out</button>
+            </div>
+          </div>
+
+          <!-- Posts Manager -->
+          <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 space-y-4">
+            <div class="flex items-center justify-between">
+              <h2 class="font-extrabold text-lg">Blog Posts (${state.posts.length})</h2>
+              <button onclick="state.editingPostId='new'; renderApp();" class="px-3 py-1.5 rounded-xl bg-brand-700 text-white text-xs font-bold">+ New Post</button>
+            </div>
+
+            ${editingPost ? `
+              <div class="bg-brand-50 border border-brand-200 rounded-2xl p-4 space-y-2.5">
+                <div class="grid sm:grid-cols-2 gap-2">
+                  <input id="p-title-en" placeholder="Title (EN)" value="${esc(editingPost.titleEn)}" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm" />
+                  <input id="p-title-am" placeholder="Title (AM)" value="${esc(editingPost.titleAm)}" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm ethiopic-text" />
+                  <input id="p-cat" placeholder="Category" value="${esc(editingPost.category)}" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm" />
+                  <input id="p-date" type="date" value="${esc(editingPost.date)}" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm" />
+                  <textarea id="p-sum-en" rows="2" placeholder="Summary (EN)" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm">${esc(editingPost.summaryEn)}</textarea>
+                  <textarea id="p-sum-am" rows="2" placeholder="Summary (AM)" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm ethiopic-text">${esc(editingPost.summaryAm)}</textarea>
+                  <textarea id="p-body-en" rows="4" placeholder="Full Body (EN, HTML allowed)" class="sm:col-span-2 px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm">${esc(editingPost.bodyEn)}</textarea>
+                  <textarea id="p-body-am" rows="4" placeholder="Full Body (AM, HTML allowed)" class="sm:col-span-2 px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm ethiopic-text">${esc(editingPost.bodyAm)}</textarea>
+                </div>
+                <div class="flex gap-2">
+                  <button onclick="savePostForm()" class="px-4 py-2 rounded-xl bg-brand-700 text-white text-xs font-bold">Save Post</button>
+                  <button onclick="state.editingPostId=null; renderApp();" class="px-4 py-2 rounded-xl bg-slate-200 text-slate-700 text-xs font-bold">Cancel</button>
+                </div>
+              </div>` : ""}
+
+            <div class="space-y-2">
+              ${state.posts.map(p => `
+                <div class="flex items-center justify-between gap-2 p-3 rounded-xl border border-slate-200">
+                  <div>
+                    <p class="text-sm font-bold text-slate-900">${esc(p.titleEn)}</p>
+                    <p class="text-xs text-slate-500">${esc(p.category)} • ${esc(p.date)}</p>
+                  </div>
+                  <div class="flex gap-1.5">
+                    <button onclick="state.editingPostId='${esc(p.id)}'; renderApp();" class="px-2.5 py-1 rounded-lg bg-slate-100 text-xs font-bold">Edit</button>
+                    <button onclick="deletePost('${esc(p.id)}')" class="px-2.5 py-1 rounded-lg bg-rose-100 text-rose-700 text-xs font-bold">Delete</button>
+                  </div>
+                </div>`).join("")}
+            </div>
+          </div>
+
+          <!-- Links Manager -->
+          <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 space-y-4">
+            <div class="flex items-center justify-between">
+              <h2 class="font-extrabold text-lg">Links Page (${state.links.length})</h2>
+              <button onclick="state.editingLinkId='new'; renderApp();" class="px-3 py-1.5 rounded-xl bg-brand-700 text-white text-xs font-bold">+ New Link</button>
+            </div>
+            ${editingLink ? `
+              <div class="bg-brand-50 border border-brand-200 rounded-2xl p-4 space-y-2.5">
+                <div class="grid sm:grid-cols-2 gap-2">
+                  <input id="l-label-en" placeholder="Label (EN)" value="${esc(editingLink.labelEn)}" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm" />
+                  <input id="l-label-am" placeholder="Label (AM)" value="${esc(editingLink.labelAm)}" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm ethiopic-text" />
+                  <input id="l-url" placeholder="https://..." value="${esc(editingLink.url)}" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm" />
+                  <input id="l-desc" placeholder="Short description" value="${esc(editingLink.desc)}" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm" />
+                </div>
+                <div class="flex gap-2">
+                  <button onclick="saveLinkForm()" class="px-4 py-2 rounded-xl bg-brand-700 text-white text-xs font-bold">Save Link</button>
+                  <button onclick="state.editingLinkId=null; renderApp();" class="px-4 py-2 rounded-xl bg-slate-200 text-slate-700 text-xs font-bold">Cancel</button>
+                </div>
+              </div>` : ""}
+            <div class="space-y-2">
+              ${state.links.map(l => `
+                <div class="flex items-center justify-between gap-2 p-3 rounded-xl border border-slate-200">
+                  <div>
+                    <p class="text-sm font-bold text-slate-900">${esc(l.labelEn)}</p>
+                    <p class="text-xs text-slate-500">${esc(l.url)}</p>
+                  </div>
+                  <div class="flex gap-1.5">
+                    <button onclick="state.editingLinkId='${esc(l.id)}'; renderApp();" class="px-2.5 py-1 rounded-lg bg-slate-100 text-xs font-bold">Edit</button>
+                    <button onclick="deleteLink('${esc(l.id)}')" class="px-2.5 py-1 rounded-lg bg-rose-100 text-rose-700 text-xs font-bold">Delete</button>
+                  </div>
+                </div>`).join("")}
+            </div>
+          </div>
+        </section>`;
+    }
+
+    function adminLogin() {
+      const email = document.getElementById("adm-email").value.trim();
+      const pass = document.getElementById("adm-pass").value;
+      if (email === ADMIN_AUTH.email && pass === ADMIN_AUTH.password) {
+        state.isAdmin = true;
+        localStorage.setItem(STORAGE_KEYS.ADMIN, "true");
+        showToast("Signed in as Admin", "success");
+        renderApp();
+      } else {
+        showToast("Invalid credentials", "error");
+      }
+    }
+
+    function adminLogout() {
+      state.isAdmin = false;
+      localStorage.removeItem(STORAGE_KEYS.ADMIN);
+      state.editingPostId = null;
+      state.editingLinkId = null;
+      renderApp();
+    }
+
+    function savePostForm() {
+      const isNew = state.editingPostId === "new";
+      const id = isNew ? "post-" + Date.now() : state.editingPostId;
+      const post = {
+        id,
+        titleEn: document.getElementById("p-title-en").value.trim(),
+        titleAm: document.getElementById("p-title-am").value.trim(),
+        category: document.getElementById("p-cat").value.trim() || "General",
+        date: document.getElementById("p-date").value || new Date().toISOString().slice(0,10),
+        author: "Yaregal Semanew",
+        summaryEn: document.getElementById("p-sum-en").value.trim(),
+        summaryAm: document.getElementById("p-sum-am").value.trim(),
+        bodyEn: document.getElementById("p-body-en").value,
+        bodyAm: document.getElementById("p-body-am").value
+      };
+      if (!post.titleEn) { showToast("Title (EN) is required", "error"); return; }
+      if (isNew) state.posts.unshift(post);
+      else state.posts = state.posts.map(p => p.id === id ? post : p);
+      savePosts();
+      state.editingPostId = null;
+      showToast("Post saved", "success");
+      renderApp();
+    }
+
+    function deletePost(id) {
+      if (!confirm("Delete this post?")) return;
+      state.posts = state.posts.filter(p => p.id !== id);
+      savePosts();
+      showToast("Post deleted", "success");
+      renderApp();
+    }
+
+    function saveLinkForm() {
+      const isNew = state.editingLinkId === "new";
+      const id = isNew ? "lnk-" + Date.now() : state.editingLinkId;
+      const link = {
+        id,
+        labelEn: document.getElementById("l-label-en").value.trim(),
+        labelAm: document.getElementById("l-label-am").value.trim(),
+        url: document.getElementById("l-url").value.trim(),
+        desc: document.getElementById("l-desc").value.trim()
+      };
+      if (!link.labelEn || !link.url) { showToast("Label and URL are required", "error"); return; }
+      if (isNew) state.links.push(link);
+      else state.links = state.links.map(l => l.id === id ? link : l);
+      saveLinks();
+      state.editingLinkId = null;
+      showToast("Link saved", "success");
+      renderApp();
+    }
+
+    function deleteLink(id) {
+      if (!confirm("Delete this link?")) return;
+      state.links = state.links.filter(l => l.id !== id);
+      saveLinks();
+      showToast("Link deleted", "success");
+      renderApp();
+    }
+
+    function exportPostsJson() {
+      const data = JSON.stringify({ posts: state.posts, links: state.links }, null, 2);
+      const blob = new Blob([data], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `blog-newborns-et-backup-${new Date().toISOString().slice(0,10)}.json`;
+      a.click();
+    }
+
+    function renderApp() {
+      const route = (state.route || "#/").split("?")[0];
+      document.getElementById("current-url-display").textContent = `${CANONICAL_ORIGIN}/${route}`;
+      document.querySelectorAll(".nav-link").forEach(el => {
+        const active = el.getAttribute("data-route") === route;
+        el.classList.toggle("bg-brand-50", active);
+        el.classList.toggle("text-brand-700", active);
+      });
+
+      const view = document.getElementById("app-viewport");
+      switch (route) {
+        case "#/about":   view.innerHTML = renderAboutPage(); break;
+        case "#/contact": view.innerHTML = renderContactPage(); break;
+        case "#/privacy": view.innerHTML = renderPrivacyPage(); break;
+        case "#/links":   view.innerHTML = renderLinksPage(); break;
+        case "#/admin":   view.innerHTML = renderAdminPage(); break;
+        case "#/":
+        default:          view.innerHTML = renderHomePage(); break;
+      }
+      initVisibleAds();
+    }
+
+    updateLangButtons();
+    renderApp();
   </script>
-  <!-- Paste your remaining <script> sections from your original index.html below, keeping CANONICAL_ORIGIN and isExternalCustomLink above. -->
 </body>
 </html>
